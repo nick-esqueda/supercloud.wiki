@@ -6,14 +6,14 @@ Supercloud is a recreation of the popular music streaming platform "SoundCloud".
 * Logged in users are able to upload a song for other people to listen to.
 * Users can edit or delete their songs.
 
-## 2. Playlists
-* All users can see and listen to playlists that other users have made. 
-* Logged in users can create and delete their own playlists.
-
-## 3. Likes
+## 2. Likes
 * Logged in users can like songs and playlists so that they can come back to their favorite music.
-* Users can also remove their likes from songs/playlists if they no longer wish to have it saved.
+* Users can also remove their likes from songs if they no longer wish to have it saved to their "likes" page.
 
-## 4. Comments
+## 3. Comments
 * Logged in users are able to comment on any song and tell the world how the track makes them feel.
 * Users can also edit and delete all comments that they've made.
+
+## 4. Playlists
+* All users can see and listen to playlists that other users have made. 
+* Logged in users can create and delete their own playlists.
