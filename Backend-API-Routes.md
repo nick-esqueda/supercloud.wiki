@@ -1,0 +1,1 @@
+Supercloud uses the following backend routes to dynamically update the website as the user interacts.
