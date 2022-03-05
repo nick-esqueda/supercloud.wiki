@@ -1,4 +1,4 @@
-This is a rough draft of potential web pages/routes and the data that would need to be displayed on each page.
+## This is a rough draft of potential web pages/routes and the data that would need to be displayed on each page.
 
 ### 1. SPLASH PAGE:
 * Sign In button (pops up a modal)
