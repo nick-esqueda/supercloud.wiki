@@ -23,12 +23,12 @@
 #### Header:
 * pfp, banner image, username, location, bio, track count
 #### Main:
-TABS:
-* ALL: song cards (order by createdAt DESC)
-* POP TRACKS: song cards (order by number of likes DESC)
-* PLAYLISTS: playlist cards (order by title)
-* LIKES: liked songs (order by createdAt DESC)
-* COMMENTS: comment cards (small) (order by createdAt DESC)
+* TABS:
+* * ALL: song cards (order by createdAt DESC)
+* * POP TRACKS: song cards (order by number of likes DESC)
+* * PLAYLISTS: playlist cards (order by title)
+* * LIKES: liked songs (order by createdAt DESC)
+* * COMMENTS: comment cards (small) (order by createdAt DESC)
 #### Sidebar:
 * likes (song cards (small) limit 3 with 'see all' button)
 * comments (comment card (small) limit 3 with 'see all' button)
