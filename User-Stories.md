@@ -44,7 +44,7 @@
 
 ## 2. SONG LIKES
 ### CREATE
-> As a logged in user, I want to "like" a song to express that it's at the very least, a decent enough song, and so that it appears in my account's "likes" page.
+> As a logged in user, I want to "like" a song to express my enthusiasm, and so that it appears in my account's "likes" page.
 #### Acceptance Criteria: I should be able to...
 * Click a like button on any song
 * See visual confirmation that I liked the song (or if the like didn't go through)
