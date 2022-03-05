@@ -40,10 +40,8 @@
 ### 6. SONG PAGE:
 #### Header/Main:
 * song playback, artwork
-* likes, num comments, artists pfp, genre
-* add to playlist button
-* like button
-* go to artist profile button
+* likes, num comments, artists pfp, genre, description
+* add to playlist button, like button, artist profile button
 #### Comment Section:
 * container with cards of comment
 * username, timestamp, content, time posted, user's pfp
