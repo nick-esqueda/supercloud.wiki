@@ -68,8 +68,13 @@
 * song cards (small)
 (...)
 
-### 10. EDIT PLAYLIST PAGE:
-* song cards (small) with 'remove song' button next to each song
+### 10. PLAYLIST CREATION:【 MODAL 】
+(...)
+
+### 10. EDIT PLAYLIST PAGE:【 MODAL 】
+* TABS:
+* * Playlist Info: Form to edit title, description, artwork
+* * Tracks: song cards (small) with 'remove song' button next to each song
 
 ### 11. SEARCH RESULTS PAGE:
 ...
