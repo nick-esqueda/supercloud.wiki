@@ -1,5 +1,3 @@
-## (work in progress)
-
 ## 1. SONGS
 ### CREATE
 > As a logged in user, I would like to upload a new song of mine so that I can share it with the world.
@@ -73,33 +71,29 @@
 
 ## 3. COMMENTS
 ### CREATE
-
+> As a logged in user, I would like to comment on any song so that, instead of even mentioning the song, I can promote my own music by copy-pasting the same message over and over again on every popular song that I come across.
 #### Acceptance Criteria: I should be able to...
-*
+* Type a message into an input box
+* Click a button to post that comment
+* Receive error messages if I submit something incorrect in the input
+* See my message on the song page after it goes through
 
 ### READ
-
+> As an anonymous user, I want to read comments that user's have made on any song so that I can "come to my own conclusions", regarding whether or not the song in question is trash.
 #### Acceptance Criteria: I should be able to...
-*
-
-### UPDATE
-
-#### Acceptance Criteria: I should be able to...
-*
+* See the comment poster's username, pfp, and the comment itself along with how long ago the comment was posted
 
 ### DELETE
-
+> As a logged in user, I would like to delete any comment that I've made when I realize my opinion was factually incorrect, which of course may never happen.
 #### Acceptance Criteria: I should be able to...
-*
+* Click a button on my message that will pop up a confirmation before completely deleting the comment
+* Cancel or confirm deletion
+* See my comment disappear into the nether after deletion
 
 
-
-
-
-
-## 4. PLAYLISTS
+## 4. PLAYLISTS (work in progress)
 ### CREATE
-> As a logged in user, I want to be able to create a playlist of songs so that I can go back and listen to things that fit my mood.
+>
 #### Acceptance Criteria: I should be able to...
 *
 
