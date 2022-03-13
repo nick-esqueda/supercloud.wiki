@@ -14,10 +14,8 @@
 
 ### 3. HOME PAGE:
 * Cards with songs user likes
-* Most popular playlists
-* Random playlists
 * Most popular songs
-* Random songs
+* Artists the user may like
 
 ### 4. USER PROFILE PAGE:
 #### Header:
@@ -32,10 +30,6 @@
 #### Sidebar:
 * likes (song cards (small) limit 3 with 'see all' button)
 * comments (comment card (small) limit 3 with 'see all' button)
-
-### 5. EDIT PROFILE PAGE:
-#### Form:
-* username, email, pfp, banner image, location, bio
 
 ### 6. SONG PAGE:
 #### Header/Main:
@@ -60,21 +54,5 @@
 * cancel button, save changes button
 * delete button with confirmation modal
 
-### 9. PLAYLIST PAGE:
-#### Header: [SAME LAYOUT AS SONG PAGE]
-* Playlist artwork
-* name, user, likes, track count, run time, updated time elapsed
-#### Main:
-* song cards (small)
-(...)
-
-### 10. PLAYLIST CREATION:【 MODAL 】
-(...)
-
-### 10. EDIT PLAYLIST PAGE:【 MODAL 】
-* TABS:
-* * Playlist Info: Form to edit title, description, artwork
-* * Tracks: song cards (small) with 'remove song' button next to each song
-
-### 11. SEARCH RESULTS PAGE:
+### 9. SEARCH RESULTS PAGE:
 ...
